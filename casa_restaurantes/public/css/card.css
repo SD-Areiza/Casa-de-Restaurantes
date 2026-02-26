@@ -1,0 +1,108 @@
+.content-card {
+    max-width: 1200px;
+    margin: auto;
+    background: #f9f9f9;
+    /* Light background */
+    margin-top: 10px;
+    perspective: 1000px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-bottom: 40px;
+}
+
+.card-flip {
+    margin: 20px;
+    perspective: 1000px;
+}
+
+.card-flip:hover .card {
+    transform: rotateY(180deg);
+}
+
+.card {
+    width: 280px;
+    /* Slightly wider */
+    height: 420px;
+    /* Slightly taller */
+    background: #ffffff;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    /* Bouncy transition */
+    box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.15);
+    border-radius: 15px;
+}
+
+.card-delantera,
+.card-atras {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+
+}
+
+.card-delantera {
+    background-size: cover;
+    background-position: center;
+
+}
+
+.card-atras {
+    transform: rotateY(180deg);
+    background: white;
+
+
+}
+
+.contenido-card-delantera {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transform: translateZ(65px);
+}
+
+.contenido-card-atras {
+    padding: 20px;
+    text-align: center;
+    transform: translateZ(65px);
+}
+
+.contenido-card-atras p {
+    margin-top: 30px;
+    font-size: 15px;
+}
+
+.contenido-card-atras input {
+    padding: 10px 15px;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 12px;
+    cursor: pointer;
+    border: none;
+    color: black;
+    background: greenyellow;
+    box-shadow: 1px 1px 20px -10px black;
+    border-radius: 10px;
+
+
+}
+
+.bg {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.5);
+}

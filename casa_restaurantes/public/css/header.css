@@ -1,0 +1,193 @@
+/* Estilos para el submenú de usuario */
+.usuario-menu .Submenu {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    padding: 0.5em 0;
+    min-width: 160px;
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 40px;
+    z-index: 100;
+}
+
+.usuario-menu li:hover>.Submenu {
+    display: block;
+}
+
+.usuario-menu .Submenu li a {
+    color: #333;
+    padding: 0.5em 1.5em;
+    display: block;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+}
+
+.usuario-menu .Submenu li a:hover {
+    background: #007bff;
+    color: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+
+/* Centrar el logo */
+.contenedor-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor-logo img {
+    height: 100px;
+    /* Adjusted height */
+    padding-top: 0;
+    padding-right: 20px;
+}
+
+.nomlogo {
+    text-align: center;
+}
+
+.nombrelogo {
+    font-family: 'Belanosima', sans-serif;
+    font-family: 'Lato', sans-serif;
+    font-size: 35px;
+    color: #fff;
+    padding-right: 10px;
+
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 120px;
+    /* Reduced height for modern look */
+    background: #2E7D32;
+    /* Deep modern green */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.menu label {
+    float: left;
+    line-height: 70px;
+    color: #fff;
+    font-size: 45px;
+    cursor: pointer;
+}
+
+#menu {
+    display: none;
+}
+
+.contenedor-menu {
+    position: fixed;
+    z-index: 5;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    transition: all 500ms ease;
+    opacity: 0;
+    visibility: hidden;
+}
+
+#menu:checked~.contenedor-menu {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cont-menu {
+    width: 100%;
+    max-width: 250px;
+    background: #1c1c1c;
+    height: 100vh;
+    position: relative;
+    z-index: 2;
+    transition: all 500ms ease;
+    transform: translateX(-100%);
+}
+
+#menu:checked~.contenedor-menu .cont-menu {
+    transform: translateX(0%);
+}
+
+.cont-menu nav {
+    transform: translateY(15%);
+
+}
+
+.cont-menu nav a {
+    display: block;
+    text-decoration: none;
+    padding: 55px;
+    color: #fff;
+    font-size: 15px;
+    border-left: 5px solid transparent;
+    transition: all 400ms ease;
+    font-family: 'Lato', sans-serif;
+}
+
+.cont-menu nav a:hover {
+    border-left: 5px solid #fff;
+}
+
+.cont-menu label {
+    position: absolute;
+    right: 5px;
+    top: 10px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+#usuarioNavegacion {
+    padding-top: -5px;
+    float: right;
+    margin-top: 10px;
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+    border-radius: 50%;
+    box-shadow: 0 4px 25px -22px black;
+    position: relative;
+
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    background: #1c1c1c;
+    min-width: 200px;
+    z-index: 2;
+    box-shadow: 0 4px 25px -22px black;
+    top: 100%;
+    left: 0;
+    right: 100%;
+    align-items: right;
+}
+
+.submenu li {
+    padding: 12px 16px;
+}
+
+.submenu li a {
+    color: #fff;
+}
+
+.menu-item:hover .submenu {
+    display: block;
+}

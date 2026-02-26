@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+
+}
+
+body {
+    background-color: #f9f9f9;
+}
+
+.foto-portada {
+    margin: auto;
+    width: 100%;
+    height: 300px;
+    position: relative;
+    margin-top: 210px;
+    margin-bottom: 50px;
+    background-image: url(../img/letrero.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-shadow: 0 8px 25px -22px white;
+}
+
+.foto-portada:before {
+    content: " ";
+    width: 100%;
+    height: 100%;
+    background: #918f8fc4;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.info-portada {
+    max-width: 800px;
+    height: 300px;
+    margin: auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+.info-portada p {
+    font-size: 30px;
+    color: #fff;
+    font-family: 'Belanosima', sans-serif;
+    font-family: 'Lato', sans-serif;
+
+}
+
+.content-cuerpo {
+    margin: auto;
+    width: 80%;
+    text-align: justify;
+    margin-top: 20px;
+    display: flex;
+
+}
+
+.presentacion {
+    width: 100%;
+    padding: 20px;
+    border-radius: 6px;
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+    box-shadow: 5px 0 25px -22px black;
+    background-color: #c9f871;
+}
+
+.articulo-text {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+    box-shadow: 5px 0 25px -22px black;
+    background-color: #c9f871;
+
+}
+
+.presentacion {
+    width: 80%;
+    margin: auto;
+    color: #fff;
+}
+
+.presentacion h2 {
+    font-weight: 35px;
+    font-size: 40px;
+    font-family: 'Belanosima', sans-serif;
+    font-family: 'Lato', sans-serif;
+
+}
+
+.articulo-text {
+    font-weight: 25px;
+    font-size: 20px;
+}
+
+.articulo-text p {
+    color: #fff;
+    font-family: 'Belanosima', sans-serif;
+    font-family: 'Lato', sans-serif;
+    font-size: 20px;
+
+}
+
+.content-aside article {
+    width: 320px;
+    border-radius: 6px;
+    box-shadow: 5px 5px 25px -22px black;
+    justify-content: center;
+    margin-left: 20px;
+    margin-right: 5px;
+    margin-bottom: 40px;
+    color: #fff;
+    background-color: #c9f871;
+
+}
+
+
+.content-aside article h3 {
+    margin-top: 10px;
+    font-size: 25px;
+    padding: 0 4px;
+    color: black;
+    font-family: 'Belanosima', sans-serif;
+    font-family: 'Lato', sans-serif;
+
+}
+
+.content-aside article p {
+    margin-top: 10px;
+    padding: 10px 4px;
+    font-size: 18px;
+    font-family: 'Belanosima', sans-serif;
+    font-family: 'Lato', sans-serif;
+    color: #fff;
+
+}
